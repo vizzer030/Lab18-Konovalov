@@ -17,3 +17,4 @@ string это строка, char это символ
 Строки неизменяемы Trim() возвращает новую строку, а text остаётся прежним
 
 Убирает пустые части от лишних пробелов чтобы они не считались словами
+<img width="463" height="290" alt="result-Konovalov" src="https://github.com/user-attachments/assets/97fa4495-8f1c-47ba-8b29-9398d3b65fe2" />
